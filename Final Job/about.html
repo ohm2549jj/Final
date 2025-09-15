@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>เกี่ยวกับ - Camera Guide</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+        }
+
+        main {
+            flex: 1;
+            /* ดัน footer ลงไปข้างล่าง */
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Camera Guide</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">หน้าแรก</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">เกี่ยวกับ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="models.html">รุ่นกล้อง</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">แกลเลอรี่</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">ติดต่อ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h2 class="text-center">เกี่ยวกับการถ่ายภาพ</h2>
+        <p class="text-center">การถ่ายภาพไม่ใช่แค่การกดชัตเตอร์ แต่เป็นการเล่าเรื่องราว ถ่ายทอดอารมณ์
+            และเก็บช่วงเวลาสำคัญไว้ตลอดไป</p>
+
+        <div class="accordion my-4" id="cameraTypes">
+            <div class="accordion-item">
+                <h2 class="accordion-header"><button class="accordion-button" data-bs-toggle="collapse"
+                        data-bs-target="#dslr">DSLR</button></h2>
+                <div id="dslr" class="accordion-collapse collapse show">
+                    <div class="accordion-body">
+                        กล้อง DSLR (Digital Single Lens Reflex) เป็นกล้องที่มีระบบกระจกสะท้อนภาพ
+                        เหมาะสำหรับผู้ที่ต้องการคุณภาพสูงและเลนส์ที่เปลี่ยนได้หลากหลาย
+                        จุดเด่นคือการโฟกัสที่รวดเร็วและแม่นยำ ใช้งานได้ดีทั้งภาพนิ่งและวิดีโอ
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse"
+                        data-bs-target="#mirrorless">Mirrorless</button></h2>
+                <div id="mirrorless" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        กล้อง Mirrorless คือกล้องที่ตัดกระจกสะท้อนภาพออก ทำให้มีขนาดเล็กและเบากว่า DSLR
+                        แต่ยังสามารถเปลี่ยนเลนส์ได้ จุดเด่นคือการถ่ายภาพเงียบ ความเร็วสูง และคุณภาพที่ไม่แพ้ DSLR
+                        เป็นที่นิยมในหมู่นักเดินทางและผู้ที่ต้องการความสะดวกสบาย
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse"
+                        data-bs-target="#compact">Compact</button></h2>
+                <div id="compact" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        กล้อง Compact หรือกล้องคอมแพค เหมาะกับผู้ที่ต้องการความสะดวกและการพกพาง่าย
+                        แม้คุณภาพอาจไม่สูงเท่า DSLR หรือ Mirrorless
+                        แต่ก็เพียงพอสำหรับการถ่ายภาพทั่วไปและการท่องเที่ยว
+                        ปัจจุบันมีรุ่นที่สามารถถ่ายวิดีโอ 4K ได้ด้วย
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse"
+                        data-bs-target="#bridge">Bridge Camera</button></h2>
+                <div id="bridge" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        กล้อง Bridge เป็นกล้องกึ่งกลางระหว่าง Compact และ DSLR
+                        มีเลนส์ซูมที่หลากหลาย ครอบคลุมทั้งมุมกว้างและระยะไกลในตัวเดียว
+                        ใช้งานง่ายกว่า DSLR แต่ให้คุณภาพที่ดีกว่า Compact
+                        เหมาะสำหรับผู้ที่ต้องการกล้องสารพัดประโยชน์โดยไม่ต้องเปลี่ยนเลนส์
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center p-3 mt-auto">
+        <p> Camera Guide | ติดตามเรา: KITTIPONG006
+            <a href="#" class="text-white ms-2">Facebook</a> ·
+            <a href="#" class="text-white ms-2">Instagram</a> ·
+            <a href="#" class="text-white ms-2">YouTube</a>
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

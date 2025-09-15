@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>กล้องของทางร้าน</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        main {
+            flex: 1;
+        }
+
+        .card-img-top {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+    <main class="container py-4">
+
+        <!-- ปุ่มเมนูด้านบน -->
+        <div class="d-flex justify-content-between mb-4">
+            <a href="index.html" class="btn btn-outline-dark">⬅️ กลับหน้าหลัก</a>
+            <a href="orders.html" class="btn btn-primary">🛒 ดูคำสั่งซื้อ</a>
+        </div>
+
+        <h1 class="text-center mb-5">The camera that the store currently has.</h1>
+        <div class="row g-4">
+
+            <!-- 1 Canon EOS R5 -->
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="img/Canon_EOS_R5 ทางร้าน.jpeg" class="card-img-top" alt="Canon EOS R5">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Canon EOS R5</h5>
+                        <p class="card-text">Mirrorless โปร 45MP 8K Video</p>
+                        <p class="text-danger fw-bold">130,000 บาท</p>
+                        <a href="detail-canon-r5.html" class="btn btn-secondary btn-sm me-2">รายละเอียด</a>
+                        <a href="order-canon-r5.html" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2 Sony A7 IV -->
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="img/sony A7 ทางร้าน.jfif" class="card-img-top" alt="Sony A7 IV">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Sony A7 IV</h5>
+                        <p class="card-text">Full Frame 33MP 4K60</p>
+                        <p class="text-danger fw-bold">89,900 บาท</p>
+                        <a href="detail-sony-a7iv.html" class="btn btn-secondary btn-sm me-2">รายละเอียด</a>
+                        <a href="order-sony-a7iv.html" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Fujifilm X-T5 -->
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="img/Fujifilm X-T5  ทางร้าน.jpeg" class="card-img-top" alt="Fujifilm X-T5">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Fujifilm X-T5</h5>
+                        <p class="card-text">APS-C 40MP ดีไซน์เรโทร</p>
+                        <p class="text-danger fw-bold">65,000 บาท</p>
+                        <a href="detail-fuji-xt5.html" class="btn btn-secondary btn-sm me-2">รายละเอียด</a>
+                        <a href="order-fuji-xt5.html" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 Nikon Z9 -->
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="img/nikonz9 ทางร้าน.jfif" class="card-img-top" alt="Nikon Z9">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Nikon Z9</h5>
+                        <p class="card-text">เรือธง Mirrorless 45MP 8K</p>
+                        <p class="text-danger fw-bold">220,000 บาท</p>
+                        <a href="detail-nikon-z9.html" class="btn btn-secondary btn-sm me-2">รายละเอียด</a>
+                        <a href="order-nikon-z9.html" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 Panasonic Lumix GH6 -->
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="img/Panasonic_Lumix_DC_GH6.jpeg" class="card-img-top" alt="Panasonic GH6">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Panasonic Lumix GH6</h5>
+                        <p class="card-text">Micro 4/3 25MP วิดีโอ 5.7K</p>
+                        <p class="text-danger fw-bold">75,000 บาท</p>
+                        <a href="detail-panasonic-gh6.html" class="btn btn-secondary btn-sm me-2">รายละเอียด</a>
+                        <a href="order-panasonic-gh6.html" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6 Sony ZV-E10 -->
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="img/Sony_ZV-E10.jpeg" class="card-img-top" alt="Sony ZV-E10">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Sony ZV-E10</h5>
+                        <p class="card-text">Vlog ยอดนิยม น้ำหนักเบา</p>
+                        <p class="text-danger fw-bold">27,900 บาท</p>
+                        <a href="detail-sony-zve10.html" class="btn btn-secondary btn-sm me-2">รายละเอียด</a>
+                        <a href="order-sony-zve10.html" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7 Canon EOS R7 -->
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="img/CANON-EOS-R7 ทางร้าน.jfif" class="card-img-top" alt="Canon EOS R7">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Canon EOS R7</h5>
+                        <p class="card-text">APS-C 32MP เหมาะกับกีฬา</p>
+                        <p class="text-danger fw-bold">48,900 บาท</p>
+                        <a href="detail-canon-r7.html" class="btn btn-secondary btn-sm me-2">รายละเอียด</a>
+                        <a href="order-canon-r7.html" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8 Fujifilm X100V -->
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="img/Fujifilm_X100V.jpeg" class="card-img-top" alt="Fujifilm X100V">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Fujifilm X100V</h5>
+                        <p class="card-text">คอมแพ็คเรโทร เลนส์ฟิกซ์</p>
+                        <p class="text-danger fw-bold">49,000 บาท</p>
+                        <a href="detail-fuji-x100v.html" class="btn btn-secondary btn-sm me-2">รายละเอียด</a>
+                        <a href="order-fuji-x100v.html" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9 Sony A1 -->
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="img/A1-ทางร้าน.jpg" class="card-img-top" alt="Sony A1">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Sony A1</h5>
+                        <p class="card-text">50MP | 8K 30fps</p>
+                        <p class="text-danger fw-bold">250,000 บาท</p>
+                        <a href="detail-sony-a1.html" class="btn btn-secondary btn-sm me-2">รายละเอียด</a>
+                        <a href="order-sony-a1.html" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10 Canon EOS R6 II -->
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="img/cannonr6ทางร้าน.png" class="card-img-top" alt="Canon EOS R6 II">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Canon EOS R6 II</h5>
+                        <p class="card-text">24MP | 4K60</p>
+                        <p class="text-danger fw-bold">92,000 บาท</p>
+                        <a href="detail-canon-r6ii.html" class="btn btn-secondary btn-sm me-2">รายละเอียด</a>
+                        <a href="order-canon-r6ii.html" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+                    </div>
+                </div>
+            </div>
+    </main>
+    <footer class="bg-dark text-light text-center py-3 mt-auto">
+        <div class="container">
+            <p class="mb-0">© 2025 Camera Shop | KITTIPONG006.</p>
+            <a href="index.html" class="text-light me-3">หน้าแรก</a>
+            <a href="models.html" class="text-light me-3">รุ่นทั้งหมด</a>
+            <a href="contact.html" class="text-light">ติดต่อเรา</a>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

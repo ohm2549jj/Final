@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คำสั่งซื้อของคุณ</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+
+        .order-box {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin: 15px auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            background-color: #fff;
+            max-width: 600px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        p {
+            margin: 5px 0;
+        }
+
+        .back-button {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .back-button a {
+            text-decoration: none;
+            background-color: #007bff;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .back-button a:hover {
+            background-color: #0056b3;
+        }
+
+        .clear-button {
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .clear-button button {
+            background-color: #dc3545;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .clear-button button:hover {
+            background-color: #c82333;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>คำสั่งซื้อของคุณ</h2>
+    <div id="ordersList"></div>
+
+    <div class="back-button">
+        <a href="index.html">กลับสู่หน้าหลัก</a>
+    </div>
+    <div class="clear-button">
+        <button onclick="clearOrders()">ล้างคำสั่งซื้อทั้งหมด</button>
+    </div>
+
+    <script>
+        const ordersList = document.getElementById("ordersList");
+        let orders = JSON.parse(localStorage.getItem("orders")) || [];
+
+        if (orders.length === 0) {
+            ordersList.innerHTML = "<p style='text-align:center; font-size:18px;'>ยังไม่มีคำสั่งซื้อ</p>";
+        } else {
+            orders.forEach((order, index) => {
+                const box = document.createElement("div");
+                box.classList.add("order-box");
+                box.innerHTML = `
+          <p><strong>ลำดับที่:</strong> ${index + 1}</p>
+          <p><strong>สินค้า:</strong> ${order.product}</p>
+          <p><strong>จำนวน:</strong> ${order.quantity}</p>
+          <p><strong>ชื่อผู้สั่ง:</strong> ${order.name}</p>
+          <p><strong>อีเมล:</strong> ${order.email}</p>
+          <p><strong>เบอร์โทร:</strong> ${order.phone}</p>
+          <p><strong>ที่อยู่:</strong> ${order.address}</p>
+          <p><strong>จังหวัด:</strong> ${order.province}</p>
+        `;
+                ordersList.appendChild(box);
+            });
+        }
+
+        function clearOrders() {
+            localStorage.removeItem("orders");
+            window.location.reload();
+        }
+    </script>
+</body>
+
+</html>
